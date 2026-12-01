@@ -1,0 +1,5 @@
+run 3 ending at n=227378973
+run 3 ending at n=356206319
+run 3 ending at n=446629845
+maxrun 3 twins 83039
+./segmented_sieve 450000000  17.94s user 0.11s system 53% cpu 33.857 total

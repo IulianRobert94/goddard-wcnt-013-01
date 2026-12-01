@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite Iulian Robert Andrei for this result. Claude (Anthropic) assisted with the search and the verification."
+title: "Goddard triplets exist (WCNT 013.01)"
+authors:
+  - family-names: "Andrei"
+    given-names: "Iulian Robert"
+    affiliation: "Independent researcher, Bucharest, Romania"
+    email: "andreiiulianrobert@gmail.com"
+    website: "https://github.com/IulianRobert94"
+repository-code: "https://github.com/IulianRobert94/goddard-wcnt-013-01"
+version: "1.0.0"
+date-released: "2026-12-01"
